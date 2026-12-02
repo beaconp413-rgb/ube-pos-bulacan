@@ -1,0 +1,4 @@
+.DS_Store
+supabase/config.toml
+supabase/.temp/
+supabase/.gitignore
